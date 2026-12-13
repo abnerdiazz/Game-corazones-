@@ -1,0 +1,21 @@
+{
+  "name": "Corazones 💗",
+  "short_name": "Corazones 💗",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffc0cb",
+  "theme_color": "#e63946",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
